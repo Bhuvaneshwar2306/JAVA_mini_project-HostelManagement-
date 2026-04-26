@@ -1,0 +1,45 @@
+/* Global Styles with Background Image */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    padding: 20px;
+    
+    /* Background Image Option 1: Local image */
+    background-image: url('../images/hostel-bg.jpg');
+    
+    /* Background Image Option 2: Online image (Uncomment to use) */
+    /* background-image: url('https://images.unsplash.com/photo-1555854877-bab0e564b8d5?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); */
+    
+    /* Background Image Option 3: Gradient with image overlay */
+    /* background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../images/hostel-bg.jpg'); */
+    
+    /* Background settings */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    
+    /* Alternative: Repeat pattern for small images */
+    /* background-repeat: repeat; */
+    /* background-size: auto; */
+}
+
+/* Optional: Add overlay to make text more readable */
+.content-wrapper {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    padding: 20px;
+    backdrop-filter: blur(5px);
+}
+
+/* Card styling for better visibility */
+.container, .card, .report-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(5px);
+}
